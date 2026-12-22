@@ -1,6 +1,6 @@
 {
   "name": "@modernpoacher/certificates",
-  "version": "0.0.212",
+  "version": "0.0.213",
   "description": "Generate root CA and self-signed certificates with OpenSSL",
   "type": "module",
   "author": {
